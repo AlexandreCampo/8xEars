@@ -1,0 +1,8 @@
+8xEars
+Copyright 2026 Alexandre Campo
+
+This hardware design is derived from Ensor-16 by Mariano Esteban
+(https://github.com/Mariano-Esteban/Ensor-384kHz-32bit), licensed under the Apache License, Version 2.0.
+It keeps the converter (TLV320ADC6140) and the way four data lanes reach the Raspberry Pi 5.
+The number of converters, the power supplies, the phantom power, the input protection, the power switches,
+the test signal and the layout are new.

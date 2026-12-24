@@ -1,0 +1,10 @@
+(sym_lib_table
+	(version 7)
+	(lib
+		(name "soundcard")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/soundcard.kicad_sym")
+		(options "")
+		(descr "Project symbols")
+	)
+)

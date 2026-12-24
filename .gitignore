@@ -1,0 +1,9 @@
+*.kicad_prl
+fp-info-cache
+*-backups/
+~*.lck
+*.lck
+fabrication/
+production/
+*.gbr
+*.drl

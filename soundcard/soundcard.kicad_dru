@@ -1,0 +1,13 @@
+(version 1)
+(rule "pads of one fine-pitch part"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U952') && B.memberOfFootprint('U952')")
+  (constraint clearance (min 0.15mm)))
+(rule "LTC2913 DD pads and grounded slug"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U954') && B.memberOfFootprint('U954')")
+  (constraint clearance (min 0.20mm)))
+(rule "LT3012 escapes at 0.5 mm pitch"
+  (condition "A.insideCourtyard('U953') && B.insideCourtyard('U953')")
+  (constraint clearance (min 0.25mm)))
+(rule "QFN corner escape"
+  (condition "A.insideCourtyard('U1002') && B.insideCourtyard('U1002')")
+  (constraint clearance (min 0.15mm)))
